@@ -1,0 +1,87 @@
+{
+    "text": null,
+    "finish_reason": null,
+    "choices": [
+        {
+            "finish_reason": "null",
+            "message": {
+                "role": "assistant",
+                "content": ""
+            }
+        }
+    ],
+    "search_info": {
+        "search_results": [
+            {
+                "icon": "https://ss1.baidu.com/6ONXsjip0QIZ8tyhnq/it/u=3021882291,1474313861&fm=195&app=88&f=JPEG?w=200&h=200",
+                "site_name": "中国商报网",
+                "index": 1,
+                "title": "产业_中国商报网(中国商网)",
+                "url": "https://www.zgswcn.com/column.html?cid=34"
+            },
+            {
+                "icon": "https://mbs1.bdstatic.com/searchbox/mappconsole/image/20220307/88eb511c-5c51-448a-a9b5-df6b24cda8c7.png",
+                "site_name": "新浪网",
+                "index": 2,
+                "title": "科技资讯AI速递:昨夜今晨科技热点一览 丨2025年11月18日",
+                "url": "https://news.sina.cn/2025-11-18/detail-infxumzi4804546.d.html"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 3,
+                "title": "2025年11月4日全球科技前沿深度观察,——航天突破、AI医疗革命与生物技术创新引领新时代",
+                "url": "https://baijiahao.baidu.com/s?id=1847869360906762819&wfr=spider&for=pc"
+            },
+            {
+                "icon": "https://img.alicdn.com/imgextra/i2/O1CN01nd3ms11Nyi7vEfjYT_!!6000000001639-55-tps-32-32.svg",
+                "site_name": "清华大学主页",
+                "index": 4,
+                "title": "数字产业观察|每周要闻(2025.11.10-11.16)",
+                "url": "https://www.iii.tsinghua.edu.cn/info/1030/5032.htm"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 5,
+                "title": "2025年11月5日科技新闻深度解析:太空探索、AI革命与全球创新生态的跃升",
+                "url": "https://baijiahao.baidu.com/s?id=1847962934997870602&wfr=spider&for=pc"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 6,
+                "title": "2025年11月11日科技新闻深度解析:创新驱动下的产业变革全景图",
+                "url": "https://baijiahao.baidu.com/s?id=1848503258289050915&wfr=spider&for=pc"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 7,
+                "title": "2025年11月13日科技前沿深度解析:6G领航、AI赋能与产业变革新纪元",
+                "url": "https://baijiahao.baidu.com/s?id=1848629273847741110&wfr=spider&for=pc"
+            },
+            {
+                "icon": "https://b.bdstatic.com/searchbox/mappconsole/image/20181024/1540366708-13657.png",
+                "site_name": "无",
+                "index": 8,
+                "title": "年底商业航天相关事件梳理:",
+                "url": "https://weibo.com/6030563679/QcJIP2Rvq"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 9,
+                "title": "2025年11月10日全球科技新闻深度解析:创新驱动下的产业变革与未来展望",
+                "url": "https://baijiahao.baidu.com/s?id=1848413665271543366&wfr=spider&for=pc"
+            },
+            {
+                "icon": "https://baijiahao.baidu.com/favicon.ico",
+                "site_name": "百家号",
+                "index": 10,
+                "title": "2025年11月3日全球科技前沿全景报告:AI突破、能源革命与太空探索的加速时代",
+                "url": "https://baijiahao.baidu.com/s?id=1847782603141143733&wfr=spider&for=pc"
+            }
+        ]
+    }
+}

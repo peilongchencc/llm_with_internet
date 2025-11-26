@@ -1,0 +1,5 @@
+fastapi[standard]
+dashscope
+loguru
+python-dotenv
+aiohttp

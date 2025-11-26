@@ -1,0 +1,8 @@
+**/.DS_Store
+**/.vscode
+**/__pycache__
+*.log
+# 排除logrotate生成的日志文件
+*.log.*
+# 忽略 nohup.out 文件
+*.out
